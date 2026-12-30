@@ -28,7 +28,8 @@ public:
 
         int left = 0;
         int count = m;                       // kitne chars baaki hain
-        int start = 0, minLen = INT_MAX;
+        int start = 0;
+        int minLen = INT_MAX;
 
         for (int right = 0; right < n; right++) {
             // s[right] ko window mein lo
